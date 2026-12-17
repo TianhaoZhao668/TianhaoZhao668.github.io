@@ -90,8 +90,8 @@ Huipeng Guo, Zikai Song, Hang Long, Jielei Zhang, Wenbing Li, Junkai Lin, **Tian
 - *Sept. 2024 - Present*, PhD, Huazhong University of Science and Technology.
 
 # 💬 Invited Talks
+- Mar. 2026: Invited Talk for Meshy.
 - Mar. 2026: Invited Talk for miHoYo (Online).
-- Mar. 2026: Invited Talk for Meshy. 
 <!-- - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
 # 💻 Internships
