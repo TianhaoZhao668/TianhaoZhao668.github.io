@@ -25,8 +25,8 @@ Apart from my research, I enjoy playing Valorant, where I often take on the role
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Our paper [MeshOctave](https://maymhappy.github.io/MeshOctave/) was accepted to ICLR 2027. Congratulations, Junkai!
-- *2026.05*: &nbsp;🎉🎉 My first paper "LATO: 3D Mesh Flow Matching with Structured TOpology Preserving LAtents" was received by ICML2026.
+- *2026.12*: &nbsp;🎉🎉 Our paper [MeshOctave](https://maymhappy.github.io/MeshOctave/) was accepted to ICLR 2027. Congrats to Junkai!
+- *2026.05*: &nbsp;🎉🎉 My first paper "LATO: 3D Mesh Flow Matching with Structured TOpology Preserving LAtents" was accepted to ICML 2026.
 
 # 📝 Publications 
 **Equal contribution⋆  Corresponding author$\dagger$**
